@@ -1,41 +1,41 @@
 text,label
-"hey why did u take $9 from my card yesterday?? i didnt even ride",billing
-"Refund please. Double payment.",billing
-"I bought the 30 day pass on the 3rd and my bank shows two seperate payments for it, can someone reverse the extra one",billing
-"The price shown before I started was way lower than what I actually paid at the end.",billing
-"what is this late return penalty on my statement, I parked it within the time limit",billing
-"Got an email receipt for a trip from Scarborough. I have never been to Scarborough.",billing
-"my annual renewal went through even tho I turned auto-renew off in september",billing
-"Can you explain the charges on my last statement? The numbers dont add up.",billing
-"overcharged",billing
-"I used a promo code for a free first ride but I still had to pay full fare, please credit it back",billing
-"seat post is cracked, wouldnt ride that one",bike_fault
-"The handle bars are bent to the left on the bike I took from the lake.",bike_fault
-"Back brake does nothing at all. Had to drag my feet to stop on the hill, really scary.",bike_fault
-"basket fell off mid ride",bike_fault
-"The tyre keeps losing air, by the end of my trip it was nearly flat again.",bike_fault
-"There's a horrible grinding noise from the pedals when I go faster",bike_fault
-"Bike 4471 has no working light at the front or back. Please pull it before someone rides it in the dark.",bike_fault
-"the e-assist motor cut out halfway and now its just a really heavy bike",bike_fault
-"Broken spokes on the front wheel.",bike_fault
-"I think the frame is damaged, there is a dent near the pedals and it creaks when I sit down",bike_fault
-"Every rack at Spadina was empty when I got there at 8",station
-"The touchscreen at the King St stop is cracked and wont respond.",station
-"Couldnt dock - all spots full - had to ride 3 blocks to find space and got charged extra time",station
-"station offline",station
-"The lock at the College location grabbed my bike but never showed a green light so I dont know if it counted",station
-"There is a big puddle and broken glass around the docking area by the library, hard to even reach the bikes.",station
-"Please put a station closer to the university residences, the nearest one is always out of bikes.",station
-"map in the app says 6 bikes at Dufferin but there were zero",station
-"Kiosk wont take my credit card at the waterfront spot",station
-"The dock jammed and the bike is stuck in it, I cant get it out",station
+"um why is there a $9 charge on my visa from you guys, i didnt ride anything yesterday",billing
+"refund pls, you charged me twice",billing
+"Bought the 30 day pass on the 3rd and my bank app shows 2 payments for it?? can someone reverse one of them",billing
+"the app said the ride would be like 3 bucks and i ended up paying almost 11",billing
+"theres a late penalty on my statment but i parked it with like 10 min to spare",billing
+"got a receipt for a trip from scarborough... ive never even been to scarborough lol",billing
+"I turned off auto renew back in september but you still took the yearly fee. Please fix",billing
+"Can someone explain my last bill to me because the numbers make zero sense",billing
+"overcharged AGAIN",billing
+"my friend code was supposed to give me a free ride but i paid full price, can i get that back",billing
+"seat post is cracked, i wouldnt ride that one if i were you",bike_fault
+"handlebars on the one i took from the lakeshore spot are bent to the left, super awkward to steer",bike_fault
+"back brake does literally nothing. had to drag my feet down the hill, actually scary",bike_fault
+"basket fell off halfway home",bike_fault
+"tire keeps going soft, by the end of my ride it was basically flat again",bike_fault
+"horrible grinding noise from the pedals whenever i speed up",bike_fault
+"Bike 4471 has no lights front or back. Someone is going to get hurt riding it at night",bike_fault
+"the e-assist died halfway and now its just a really heavy bike lol",bike_fault
+"couple of spokes snapped on the front wheel",bike_fault
+"i think the frame is bent or something, theres a dent near the pedals and it creaks when i sit",bike_fault
+"every single rack at spadina was empty when i got there at 8",station
+"touchscreen at the king st stop is cracked and wont respond to anything",station
+"couldnt find a free spot to park, rode 3 blocks looking and got charged for the extra time",station
+"station is offline",station
+"the lock at the college location grabbed the bike but never went green so idk if it counted",station
+"theres a huge puddle and broken glass around the bikes by the library, cant even get to them",station
+"pls put a station closer to the res buildings, the closest one is always empty",station
+"map says 6 bikes at dufferin, there were zero",station
+"kiosk at the waterfront wont take my card",station
+"bike is jammed in the dock and i cant pull it out",station
 "cant sign in",account
-"I changed phones and now the app wants a code sent to my old number which I no longer have.",account
-"How do I update my home address on my profile?",account
-"My accoutn got locked after too many tries, please unlock it",account
-"I'd like to add my teenage son to my membership as a family member, is that possible?",account
-"Please close my account, I'm moving out of the city next month and won't be using it.",account
-"the app keeps logging me out every time I open it",account
-"Wrong birthday on my profile and there is no button to edit it",account
-"I signed up with my work email and want to move everything to my personal gmail",account
-"Never recieved the confirmation email after registering",account
+"got a new phone and now the app wants a code sent to my old number which i dont have anymore",account
+"how do i change my address on my profile",account
+"my accoutn got locked after i typed the password wrong a few times, can you unlock it",account
+"can i add my son to my membership? hes 15",account
+"Please close my account, I'm moving out of the city next month",account
+"app keeps logging me out every single time i open it",account
+"my birthday is wrong on my profile and theres no way to edit it",account
+"signed up with my work email, want to move everything over to my personal gmail",account
+"never recieved the confirmation email after i registered",account
