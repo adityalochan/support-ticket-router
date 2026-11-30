@@ -221,3 +221,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Lab 09: the saved model is ~250 MB. Recreate it with python run_experiments.py.
+model/
+# reports/ is deliberately NOT ignored.
