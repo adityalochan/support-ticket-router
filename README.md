@@ -81,15 +81,15 @@ The test result matches validation (0.904 against 0.919). Of the model's 23 test
 
 ## Your own 40 messages
 
-`data/own_messages.csv` holds 40 messages I wrote myself, ten per queue. They are short and long, use other wording, and include typos ("accoutn", "recieved"). They were never used for training or choosing settings, and were scored once:
+`data/own_messages.csv` holds 40 messages I wrote myself, ten per queue. They are short and long, use other wording, and include typos and slang ("statment", "accoutn", "lol", "idk"). They were never used for training or choosing settings, and were scored once:
 
 | Method | Test accuracy | Own messages accuracy |
 |---|---|---|
 | Most common label | 0.292 | 0.250 |
-| TF-IDF | 0.858 | 0.725 |
-| Full fine-tune | 0.904 | 0.850 |
+| TF-IDF | 0.858 | 0.700 |
+| Full fine-tune | 0.904 | 0.900 |
 
-The result does **not** fully match the test result. Both models do worse on my wording, and TF-IDF drops much further (13 points against 5). So the generated messages flatter the models, especially the one that relies on repeated words.
+For the fine-tuned model the result matches the test result (0.900 against 0.904). For TF-IDF it does not: it drops 16 points (0.858 to 0.700). So the generated messages flatter TF-IDF, which relies on the generator's repeated words, but not the fine-tuned model.
 
 ## Publishing
 
@@ -115,7 +115,7 @@ The result does **not** fully match the test result. Both models do worse on my 
 
 ## Limitations
 
-- **Invented data.** All 1,200 messages are generated from a small set of sentence patterns. My 40 messages show scores drop on other wording, so real customer messages will likely score lower again.
+- **Invented data.** All 1,200 messages are generated from a small set of sentence patterns. My 40 messages show TF-IDF drops on other wording. The fine-tuned model held up on them, but 40 messages are too few to promise the same on real customers.
 - **A ceiling from vague messages.** About one in eight messages cannot be sorted from its text, so no model can reach 100%, and the model's confident score on such a message is a guess.
 - **Mixed topics.** A message about two problems is labelled only by the first. The model cannot send it to two queues.
 - **Small evidence.** Three seeds, 240 test rows and 40 own messages give rough numbers. A difference of one or two points should not be trusted.

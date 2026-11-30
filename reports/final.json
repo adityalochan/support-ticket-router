@@ -29,12 +29,12 @@
       "macro_f1": 0.1
     },
     "tfidf": {
-      "accuracy": 0.725,
-      "macro_f1": 0.7206
+      "accuracy": 0.7,
+      "macro_f1": 0.6952
     },
     "full": {
-      "accuracy": 0.85,
-      "macro_f1": 0.8507
+      "accuracy": 0.9,
+      "macro_f1": 0.8999
     }
   }
 }
