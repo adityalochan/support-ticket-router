@@ -18,9 +18,10 @@ ID2LABEL = dict(enumerate(LABELS))
 MAX_LENGTH = 64  # the longest generated message is about 50 tokens
 
 # Chosen on the validation rows (see reports/settings_search.csv).
+# Tried at 300 rows, seed 0: head_only 1e-3 and 1e-2, full 3e-5 and 1e-4, 6 epochs.
 SETTINGS = {
-    "head_only": {"lr": 1e-3, "epochs": 5},
-    "full": {"lr": 5e-5, "epochs": 5},
+    "head_only": {"lr": 1e-2, "epochs": 6},
+    "full": {"lr": 1e-4, "epochs": 6},
 }
 BATCH_SIZE = 16
 
