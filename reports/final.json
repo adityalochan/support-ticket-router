@@ -1,0 +1,40 @@
+{
+  "chosen_method": "full",
+  "chosen_on": "mean validation accuracy at n_train=300",
+  "validation_mean_accuracy": {
+    "full": 0.9195,
+    "head_only": 0.8125,
+    "most_common": 0.2875,
+    "tfidf": 0.8444
+  },
+  "n_train": 300,
+  "seed": 0,
+  "test": {
+    "most_common": {
+      "accuracy": 0.2917,
+      "macro_f1": 0.1129
+    },
+    "tfidf": {
+      "accuracy": 0.8583,
+      "macro_f1": 0.8572
+    },
+    "full": {
+      "accuracy": 0.9042,
+      "macro_f1": 0.9046
+    }
+  },
+  "own_messages": {
+    "most_common": {
+      "accuracy": 0.25,
+      "macro_f1": 0.1
+    },
+    "tfidf": {
+      "accuracy": 0.725,
+      "macro_f1": 0.7206
+    },
+    "full": {
+      "accuracy": 0.85,
+      "macro_f1": 0.8507
+    }
+  }
+}
