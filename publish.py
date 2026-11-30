@@ -25,7 +25,15 @@ def main() -> None:
     print(f"Model: https://huggingface.co/{model_id}")
 
     space_id = f"{user}/{SPACE_NAME}"
-    api.create_repo(space_id, repo_type="space", space_sdk="gradio", exist_ok=True)
+    # A free account may only host a Gradio Space on ZeroGPU hardware; without it
+    # Hugging Face answers "402 Payment Required".
+    api.create_repo(
+        space_id,
+        repo_type="space",
+        space_sdk="gradio",
+        space_hardware="zero-a10g",
+        exist_ok=True,
+    )
     api.upload_folder(folder_path=SPACE_DIR, repo_id=space_id, repo_type="space")
     print(f"Space: https://huggingface.co/spaces/{space_id}")
 
